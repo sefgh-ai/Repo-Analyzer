@@ -1,0 +1,11 @@
+pygithub
+langchain
+huggingface-hub
+google-generativeai
+chromadb
+sentence-transformers
+pydantic
+torch
+urlparse
+BaseModel
+requests
