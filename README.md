@@ -32,3 +32,11 @@ Preparing concise summaries for documentation or project reports.
 Feeding structured repo insights into SEFGH-DB for powering AI-driven GitHub search.
 
 Generating complete repository intelligence reports for decision-making, reviews, or archival.
+
+ <img width="503" height="409" alt="Screenshot 2025-09-08 at 18 42 35" src="https://github.com/user-attachments/assets/3e2450c7-4ae2-4951-99a5-8f94ad27f0f3" />
+
+<img width="180" height="745" alt="Screenshot 2025-09-08 at 18 43 23" src="https://github.com/user-attachments/assets/f5420f8d-38bd-46dc-9d14-6c68a8bc0aaf" />
+
+<img width="469" height="607" alt="Screenshot 2025-09-08 at 18 43 02" src="https://github.com/user-attachments/assets/f992788b-bb04-4bac-91b7-38bace9c00ee" />
+
+<img width="806" height="359" alt="Screenshot 2025-09-08 at 18 43 32" src="https://github.com/user-attachments/assets/56986c5e-1220-479f-a104-4979348421a1" />
